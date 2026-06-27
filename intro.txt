@@ -1,0 +1,10 @@
+Web development
+    - HTML
+    - CSS
+    - JavaScript
+
+CSS => Cascading Style Sheet
+
+Three Way 1) Inline CSS => Style Attribute
+          2) Internal CSS => style tag
+          3) External CSS => link tag (.css)

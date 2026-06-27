@@ -1,0 +1,42 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Document</title>
+</head>
+<style>
+    *{
+        margin: 0;
+        padding: 0;
+        box-sizing: border-box;
+    }
+
+    body{
+        height: 100vh;
+        background: #212121;
+        display: flex;
+        justify-content: center;
+        align-items: center;
+        color: white;
+    }
+
+    .box{
+
+        padding: 20px;
+        /* box-shadow: x-axis y-axis blur color; */
+        /* box-shadow: -10px -10px 10px red,10px 10px 20px yellow,10px -10px 20px blue,-10px 10px 30px orangered; */
+        transition: all 0.3s ease;
+    }
+    
+    .box:hover{
+        box-shadow: -2px -2px 5px white,2px 2px 5px white;
+    }
+
+</style>
+<body>
+    <div class="box">
+        Css Box
+    </div>
+</body>
+</html>
